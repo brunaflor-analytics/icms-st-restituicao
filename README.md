@@ -126,5 +126,4 @@ exemplos_saida/       saídas da simulação (valores fictícios)
 Bruna Flor — [LinkedIn](https://www.linkedin.com/in/bruna-flor) ·
 [GitHub](https://github.com/brunaflor-analytics)
 
-Licença MIT (ver `LICENSE`), aguardando aprovação final da autora para
-este repositório.
+Licença MIT (ver `LICENSE`).
