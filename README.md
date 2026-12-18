@@ -7,8 +7,8 @@ nota e uma trilha de auditoria completa.
 
 > **Dados:** este repositório não contém nenhum dado real. A demonstração
 > roda com dados sintéticos gerados pelo próprio projeto. Os números do
-> caso real citados abaixo são apenas os resultados já divulgados pela
-> autora.
+> caso real citados abaixo são apenas os resultados agregados que eu
+> divulgo publicamente.
 
 ## O problema
 
@@ -52,7 +52,7 @@ produtos podia pedir restituição, mas dentro de uma janela curta
 Demanda emergencial construída em cerca de duas semanas. A execução
 completa rodava em menos de 5 minutos, localizou quase todas as notas
 necessárias e viabilizou aproximadamente **R$ 2 milhões** em
-restituição de ICMS-ST. Foi o primeiro código da autora; esta versão é
+restituição de ICMS-ST. Foi o meu primeiro código; esta versão é
 uma refatoração sanitizada, com a mesma lógica de cálculo, organizada em
 módulos, com configuração externa, logging e testes.
 
