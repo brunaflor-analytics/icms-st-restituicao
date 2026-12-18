@@ -1,0 +1,18 @@
+# Dados reais nunca entram no repositório
+dados/
+dados_simulados/
+saida/
+config.json
+*.xlsx
+!exemplos_saida/*.xlsx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sistema/editor
+.DS_Store
+.vscode/
+.idea/
