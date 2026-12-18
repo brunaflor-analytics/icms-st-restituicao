@@ -1,0 +1,14 @@
+{
+  "aviso": "SIMULAÇÃO com dados fictícios. Nenhum valor é real.",
+  "lojas_ficticias": 3,
+  "linhas_detalhadas": 15,
+  "itens_ainda_sem_xml": 3,
+  "icms_st_calculado_simulado": 7219.8,
+  "icms_st_estimado_sem_xml_simulado": 589.68,
+  "duracao_segundos": 0.254,
+  "arquivos_gerados": [
+    "consolidado_icms_st.xlsx",
+    "detalhados_por_loja.xlsx",
+    "consolidado_por_loja.xlsx"
+  ]
+}
